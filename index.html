@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Pra você 💙</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bg-music" loop>
+  <source src="music/musica.mp3" type="audio/mpeg">
+</audio>
+
+<section class="hero">
+  <h2 class="top-text">Feliz nossos 2 meses 💙🌻</h2>
+  <h1 id="typing">Eu fiz isso porque você é importante demais pra mim...</h1>
+  <button onclick="startExperience()">Descobre o porquê ❤️</button>
+</section>
+
+<section class="section fade">
+  <p>Às vezes, as melhores coisas da vida começam sem a gente perceber...</p>
+  <p>E quando eu percebi... já era você.</p>
+</section>
+
+<section class="section fade">
+  <p>A gente já se conhecia...</p>
+  <p>Mas foi na amizade que tudo começou de verdade...</p>
+  <p>E quando a gente viu... já não era mais só amizade.</p>
+</section>
+
+<section class="section fade">
+  <p>Teve um dia que eu precisei colocar em palavras tudo o que eu sentia...</p>
+  <p>Não só dizer que te amava... mas explicar o porquê.</p>
+  <p>E no meio de tudo aquilo...</p>
+  <p>veio a pergunta que mudou tudo:</p>
+  <p class="highlight">"Você quer namorar comigo?"</p>
+</section>
+
+<section class="section fade">
+  <h2>Alguns momentos que significam tudo pra mim...</h2>
+  <div class="buttons">
+    <button onclick="openModal(1)">🌻 Quando tudo começou</button>
+    <button onclick="openModal(2)">💙 Você</button>
+    <button onclick="openModal(3)">🤝 Nós</button>
+  </div>
+</section>
+
+<section class="section fade">
+  <p>Você é intensidade...</p>
+  <p>É 320 por hora...</p>
+  <p>É risada sem motivo...</p>
+  <p>E é exatamente por isso que eu amo você.</p>
+</section>
+
+<section class="section fade">
+  <p>E sim… você é completamente doidinha.</p>
+  <p>Tipo… nível 320 fácil.</p>
+  <p><strong>Minha PCDzinha 💙</strong></p>
+  <p>(Pessoa Com Doçura… às vezes duvidosa 😅)</p>
+  <p>Mas é exatamente esse seu jeitinho que me faz rir até quando não tem motivo.</p>
+</section>
+
+<section class="section fade">
+  <p>E como ja te disse outras vezes:</p>
+  <p>De todos os caminhos que eu já tentei seguir...</p>
+  <p>Você foi a única onde eu consegui enxergar um futuro de verdade.</p>
+  <p>Não é só um sonho...</p>
+  <p>É algo que eu sei que dá certo... porque é com você.</p>
+</section>
+
+<section class="section fade">
+  <p>Se eu tivesse que te representar em algo...</p>
+  <p>Seria um girassol 🌻</p>
+  <p>Porque você ilumina tudo ao seu redor...</p>
+  <p>E até nos dias nublados... você traz luz.</p>
+</section>
+
+<section class="section final fade">
+  <p>Esses dois meses são só o começo...</p>
+  <p>De algo que já significa muito pra mim.</p>
+  <p>Cada momento com você só me dá mais certeza de tudo isso.</p>
+  <h2>Feliz nossos 2 meses, minha princesa 💙🌻</h2>
+  <p>Eu te amo.</p>
+</section>
+
+<div id="modal" class="modal" onclick="closeModal()">
+  <div class="modal-content" onclick="event.stopPropagation()">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <img id="modal-img" src="" alt="Foto">
+    <p id="modal-text"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
